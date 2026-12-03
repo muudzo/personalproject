@@ -20,12 +20,14 @@ object MistPalette {
     private class Key(val elevation: Double, val base: Int, val shadow: Int, val light: Int)
 
     // Sun elevation in degrees → colours. Kept light enough that the dark status bar icons stay readable.
+    // Calm city colours: warm morning cream, crisp sage at midday, and a soft slate at night.
+    // Cleared silhouettes can use the teal/sage tint for a reassuring rather than punitive map.
     private val keys = listOf(
-        Key(-12.0, argb(236, 196, 203, 224), rgb(150, 160, 205), rgb(212, 220, 248)), // night
-        Key(-6.0, argb(236, 214, 210, 232), rgb(178, 168, 214), rgb(232, 224, 250)),  // blue hour
-        Key(-1.0, argb(236, 248, 222, 226), rgb(250, 196, 204), rgb(255, 232, 228)),  // sunrise / sunset
-        Key(5.0, argb(236, 250, 236, 230), rgb(255, 222, 212), rgb(255, 244, 236)),   // golden hour
-        Key(12.0, argb(236, 244, 245, 250), rgb(255, 255, 255), rgb(255, 255, 255)),  // day
+        Key(-12.0, argb(236, 40, 54, 68), rgb(84, 111, 116), rgb(152, 173, 164)), // evening slate
+        Key(-6.0, argb(236, 82, 99, 107), rgb(112, 137, 134), rgb(176, 194, 179)), // calm dusk
+        Key(-1.0, argb(236, 226, 214, 194), rgb(178, 184, 168), rgb(244, 232, 210)), // warm sunrise
+        Key(5.0, argb(236, 238, 227, 204), rgb(169, 190, 174), rgb(248, 241, 220)), // morning sage
+        Key(12.0, argb(236, 234, 239, 232), rgb(129, 164, 155), rgb(255, 251, 239)), // crisp midday
     )
 
     fun at(epochMs: Long, lat: Double, lon: Double): Colors = forElevation(sunElevation(epochMs, lat, lon))

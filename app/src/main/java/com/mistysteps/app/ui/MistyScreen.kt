@@ -135,7 +135,6 @@ fun MistyScreen() {
     val activity = LocalActivity.current
     val map = remember { MapController(context) }
     val recording by RecordingService.recording.collectAsState()
-    val distance by FogStore.distanceMeters.collectAsState()
     var showStats by rememberSaveable { mutableStateOf(false) }
     var showYou by rememberSaveable { mutableStateOf(false) }
     var postcardWalk by rememberSaveable { mutableStateOf<Long?>(null) }
@@ -343,7 +342,10 @@ fun MistyScreen() {
                 val key = PillRefresh.key(FogStore.version.value.toLong(), here?.first, here?.second)
                 if (key != lastKey) {
                     val content = try {
-                        pillContent(source.compute(here?.first, here?.second))
+                        val neighborhoodName = here?.let { place ->
+                            source.neighbourhood(place.first, place.second).stat?.area?.name
+                        }
+                        CityFamiliarity(neighborhoodName, FogStore.index.bucketCount()).toPill()
                     } catch (e: CancellationException) {
                         throw e
                     } catch (e: Exception) {

@@ -35,10 +35,10 @@ class MistPaletteTest {
     @Test
     fun paletteEndsAreDayAndNight() {
         val day = MistPalette.forElevation(40.0)
-        assertEquals(0xECF4F5FA.toInt(), day.base)
-        assertEquals(0xFFFFFFFF.toInt(), day.shadowTint)
+        assertEquals(0xECEAEFE8.toInt(), day.base)
+        assertEquals(0xFF81A49B.toInt(), day.shadowTint)
         val night = MistPalette.forElevation(-30.0)
-        assertEquals(0xECC4CBE0.toInt(), night.base)
+        assertEquals(0xEC283644.toInt(), night.base)
         val dusk = MistPalette.forElevation(-3.5)
         assertEquals(236, dusk.base ushr 24)
     }
