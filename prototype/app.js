@@ -120,6 +120,11 @@ function updateStatus() {
   const active = activeZone();
   $("zoneLabel").textContent = active?.properties.name || "Property coverage";
   $("coverageLabel").textContent = active ? `${coverageForFeature(active)}% inspected` : `${overallCoverage()}% inspected`;
+  const familiar = window.FieldSweepShared?.CityFamiliarity?.format(
+    active?.properties.name,
+    Object.keys(state.coveredCells).length,
+  );
+  if (familiar) $("familiarityLabel").textContent = familiar.caption;
   renderCycleHistory();
 }
 

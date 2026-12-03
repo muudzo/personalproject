@@ -4,6 +4,7 @@ const ASSETS = [
   "./index.html",
   "./styles.css",
   "./app.js",
+  "./shared/city-familiarity.js",
   "./property-zones.json",
   "./manifest.webmanifest",
 ];
