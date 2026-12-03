@@ -1,0 +1,358 @@
+<resources>
+    <!-- app_name comes from the build type: "Misty Steps" (release) or "Misty Steps Dev" (debug). -->
+    <!-- Words: "mist" is the word for the fog you clear, everywhere. "Wander" is what you do while recording. -->
+
+    <!-- Notification -->
+    <string name="channel_name">Wandering</string>
+    <string name="notif_title">Wandering through the mist</string>
+    <string name="notif_text">Your steps are clearing the mist</string>
+    <string name="notif_text_vehicle">Moving too fast. Mist only clears when you walk, run or cycle.</string>
+    <string name="notif_stop">Stop</string>
+    <string name="channel_still_name">Reminders</string>
+    <string name="notif_still_title">Still recording your walk</string>
+    <string name="notif_still_text">You have not moved for 10 minutes. Tap to open the app, or stop the walk.</string>
+    <string name="toast_pocket">Lock your phone and put it in your pocket. It keeps recording.</string>
+
+    <!-- Common -->
+    <string name="back">Back</string>
+    <string name="back_to_map">Back to map</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="share">Share</string>
+    <string name="not_now">Not now</string>
+
+    <!-- Map screen -->
+    <string name="start_wandering">Start wandering</string>
+    <string name="stop_wandering">Stop wandering</string>
+    <string name="show_my_location">Show my location</string>
+    <string name="drop_a_pin">Drop a pin</string>
+    <string name="place_a_pin">Place a pin on the map</string>
+    <string name="place_pin_hint">Move the map to the spot.</string>
+    <string name="place_pin_confirm">Drop here</string>
+    <string name="pin_next_spot">Choose the spot</string>
+    <string name="place_pin_cancel">Cancel</string>
+    <string name="mist_cleared">%1$s of mist cleared</string>
+    <!-- The pill at the top of the map: %1$s is the place, %2$s the share of it you cleared (0.066%). -->
+    <string name="pill_place_line">in %1$s (%2$s)</string>
+    <string name="pill_total_caption">buckets of mist cleared</string>
+    <string name="banner_pin_tip">Tip: tap the knot button or long-press the map to leave a pin. Tap to close.</string>
+    <string name="banner_start">Tap Start wandering and go outside!</string>
+    <string name="toast_pin_fog">Pins go on cleared ground. Walk here first.</string>
+    <string name="toast_looking">Looking for you in the mist…</string>
+    <string name="locate_looking">Looking for you in the mist…</string>
+    <string name="locate_improving">Getting a better fix (about %1$d m)</string>
+    <string name="locate_improving_unknown">Getting a better fix…</string>
+    <string name="locate_approximate">Roughly here (about %1$d m). Looking for GPS…</string>
+    <string name="locate_approximate_unknown">Roughly here. Looking for GPS…</string>
+    <string name="locate_not_found">Can\'t find you yet. Try going outside, or check that Location is on.</string>
+    <string name="toast_precise">Precise location is needed to clear the mist</string>
+    <string name="toast_location_off">Turn on location to clear the mist</string>
+    <string name="dialog_rationale_title">Your steps clear the mist</string>
+    <string name="dialog_rationale_text">Misty Steps needs your precise location while you wander, so it can clear the mist within 50 m of you. Your trail is only stored on this phone.</string>
+    <string name="dialog_continue">Continue</string>
+    <string name="dialog_settings_title">Location permission is off</string>
+    <string name="dialog_settings_text">To clear the mist, allow Misty Steps to use your precise location in Settings (Permissions → Location → Allow only while using the app, with “Use precise location” on).</string>
+    <string name="open_settings">Open settings</string>
+
+    <!-- Stats screen -->
+    <string name="stats_title">Your mist map</string>
+    <string name="stats_measuring">Measuring the mist…</string>
+    <string name="stat_wandered">Wandered</string>
+    <string name="stat_cleared">Cleared</string>
+    <string name="stats_plenty_left">Plenty left to explore.</string>
+    <string name="stats_walks_header">Your walks</string>
+    <string name="stats_places_header">Your places</string>
+    <string name="stats_more_header">More</string>
+    <string name="stats_privacy">City and country borders come with the app, so working out where you are happens on this phone. Your trails never leave it. Maps are downloaded from maps.potloodgum.com, which only learns which areas you pick. If you allow it, the app also counts how often it is opened, anonymously.</string>
+    <string name="stats_note_outside">City and country stats only cover the Netherlands for now.</string>
+    <string name="stats_note_unknown">Start wandering once and your city and country stats will appear.</string>
+    <string name="feedback_row_title">Send feedback</string>
+    <string name="feedback_row_sub">A bug, an idea, a street that’s wrong: I read everything</string>
+    <string name="made_by_title">Made by Potloodgum</string>
+    <string name="made_by_sub">Who made this, and why</string>
+    <string name="version_app">Misty Steps %1$s</string>
+    <string name="version_plain">Version %1$s</string>
+    <string name="walk_now">wandering now</string>
+    <string name="walk_new_mist">%1$s new mist</string>
+    <string name="walks_show_fewer">Show fewer</string>
+    <string name="walks_show_all">Show all %1$d walks</string>
+    <string name="pins_empty">Leave a pin when something catches your eye: tap the pin button while you wander.</string>
+    <string name="streets_counting">Counting streets…</string>
+    <string name="hood_finding">Finding your neighbourhood…</string>
+    <string name="streets_header">Streets</string>
+    <string name="streets_walked">%1$d of %2$d streets walked</string>
+    <string name="streets_still">Still in the mist</string>
+    <string name="streets_pct_walked">%1$s walked</string>
+    <string name="streets_more">and %1$d more</string>
+    <string name="area_world">World</string>
+    <string name="area_country">Country</string>
+    <string name="area_city">City</string>
+    <string name="area_neighbourhood">Neighbourhood</string>
+    <string name="area_earth">Earth</string>
+    <string name="area_cleared_of">%1$s of %2$s cleared</string>
+    <string name="area_one_in">1 in %1$s</string>
+    <string name="duration_under_minute">under a minute</string>
+    <string name="duration_min">%1$d min</string>
+    <string name="duration_h_min">%1$d h %2$02d min</string>
+
+    <!-- Backup -->
+    <string name="backup_title">Your trails</string>
+    <string name="backup_intro">Save all your trails and walks to a file, or add them from one: for a backup or a new phone. </string>
+    <string name="backup_export">Export</string>
+    <string name="backup_import">Import</string>
+    <string name="backup_stop_to_import">Stop wandering to import.</string>
+    <string name="backup_saved">Saved %1$s</string>
+    <string name="backup_save_failed">Couldn’t save the file</string>
+    <string name="backup_read_failed">Couldn’t read the file</string>
+    <string name="backup_not_a_backup">This file isn’t a Misty Steps backup.</string>
+    <string name="backup_newer">This backup comes from a newer Misty Steps. Update the app first.</string>
+    <string name="backup_broken_pin">This backup has a broken pin in it.</string>
+    <string name="backup_broken_point">This backup has a broken point in it.</string>
+    <string name="backup_add_title">Add these trails?</string>
+    <string name="backup_add_body">This backup from %1$s has %2$s. They’ll be added to the trails on this phone. Nothing here is deleted, and points you already have are skipped.</string>
+    <string name="backup_add_button">Add trails</string>
+    <string name="backup_added">Added %1$s</string>
+    <string name="backup_add_failed">Couldn’t import the trails</string>
+    <string name="backup_counts">%1$s, %2$s and %3$s</string>
+    <plurals name="backup_points">
+        <item quantity="one">%1$s point</item>
+        <item quantity="other">%1$s points</item>
+    </plurals>
+    <plurals name="backup_walks">
+        <item quantity="one">%1$s walk</item>
+        <item quantity="other">%1$s walks</item>
+    </plurals>
+    <plurals name="backup_pins">
+        <item quantity="one">%1$s pin</item>
+        <item quantity="other">%1$s pins</item>
+    </plurals>
+
+    <!-- Pins -->
+    <string name="pin_leave">Leave a pin</string>
+    <string name="pin_edit_title">Edit pin</string>
+    <string name="pin_place">Place pin</string>
+    <string name="pin_delete">Delete</string>
+    <string name="pin_edit">Edit</string>
+    <string name="pin_remove_title">Remove this pin?</string>
+    <string name="pin_remove">Remove</string>
+    <string name="pin_keep">Keep</string>
+    <string name="pin_on_walk">on your walk of %1$s</string>
+    <string name="pin_note">Note</string>
+    <string name="pin_note_optional">Note (optional)</string>
+    <string name="pin_note_hint">the bench by the red door</string>
+
+    <!-- Postcard -->
+    <string name="postcard_title">Your walk</string>
+    <string name="postcard_description">Postcard of your walk</string>
+    <string name="postcard_failed">Couldn’t draw this walk.</string>
+    <string name="postcard_painting">Painting your postcard…</string>
+    <string name="postcard_saved_photos">Saved to Photos</string>
+    <string name="postcard_saved">Saved to Pictures › Misty Steps</string>
+    <string name="postcard_use_share">Use Share to save it on this phone</string>
+    <string name="postcard_save_failed">Couldn’t save the postcard</string>
+    <string name="postcard_close">Back</string>
+    <string name="postcard_share_chooser">Share your walk</string>
+    <string name="osm_credit">© OpenStreetMap contributors · © OpenMapTiles</string>
+
+    <!-- Characters. The name and blurb in assets/characters.txt are the fallback. -->
+    <string name="characters_title">Who walks the mist?</string>
+    <string name="characters_sub">Pick your wanderer. They’ll walk with you on the map.</string>
+
+    <!-- The "You" page: your character and the settings. -->
+    <string name="you_title">You</string>
+    <string name="you_settings_header">Settings</string>
+    <string name="you_about_header">About</string>
+    <string name="you_change_character">Change character</string>
+    <string name="character_cat_name">Trail Cat</string>
+    <string name="character_cat_blurb">Nine lives, zero regrets.</string>
+    <string name="character_dog_name">Scout Dog</string>
+    <string name="character_dog_blurb">Has sniffed every lamppost. Wants to sniff more.</string>
+    <string name="character_otter_name">Sea Otter</string>
+    <string name="character_otter_blurb">Left the sea for a stroll. Isn’t going back.</string>
+    <string name="character_capybara_name">Capybara</string>
+    <string name="character_capybara_blurb">Unbothered. Moisturised. Zero cares given.</string>
+    <string name="character_cow_name">Wander Cow</string>
+    <string name="character_cow_blurb">Mooved out to see the world.</string>
+    <string name="character_horse_name">Trek Horse</string>
+    <string name="character_horse_blurb">Walks everywhere. Refuses to carry you.</string>
+    <string name="character_duck_name">Waddle Duck</string>
+    <string name="character_duck_blurb">An Indian runner duck: upright, two feet, always in a hurry to a puddle.</string>
+    <string name="character_rat_name">Santa Rat</string>
+    <string name="character_rat_blurb">On the nice list, mostly.</string>
+    <string name="character_blackcat_name">Black Cat</string>
+    <string name="character_blackcat_blurb">Bad luck not included.</string>
+    <string name="character_fox_name">Fox</string>
+    <string name="character_fox_blurb">Raids bins at midnight. No shame about it.</string>
+
+    <!-- The one-time Christmas card that offers the Santa Rat. -->
+    <string name="rat_card_title">Merry Christmas!</string>
+    <string name="rat_card_body">A new friend joined the walk: the Santa Rat, hat and all. Want to walk with it?</string>
+    <string name="rat_card_try">Try the rat</string>
+    <string name="rat_card_later">Not now</string>
+
+    <!-- About screen. Plain text; edit freely. -->
+    <string name="about_title">About Misty Steps</string>
+    <string name="about_maker">Made by Tjerk at Potloodgum, a one-person studio in Leeuwarden. Fixing the world in tiny steps.</string>
+    <string name="about_why">I wanted a reason to walk down streets I had never been down. Misty Steps turns your own neighbourhood into a map to uncover, one step (or pedal, or push) at a time.</string>
+    <string name="about_promise">No ads, no accounts. Your trails never leave your phone. If you allow it, the app counts how often it is opened, with nothing that says who you are.</string>
+    <string name="about_feedback_text">Found a bug, or have an idea? Tell me. I read everything.</string>
+    <string name="about_feedback_button">Send feedback</string>
+    <string name="about_credits">Map data © OpenStreetMap contributors (ODbL), map design © OpenMapTiles. City and country borders are made from an OpenStreetMap dump and come with the app.</string>
+    <string name="no_mail_app">No mail app found. Write to %1$s</string>
+
+    <!-- Pin labels. The key in pin/PinLabel.kt is what's stored; these texts can change freely. -->
+    <string name="pin_group_rest">Rest</string>
+    <string name="pin_group_senses">Senses</string>
+    <string name="pin_group_animals">Animals</string>
+    <string name="pin_group_finds">Finds</string>
+    <string name="pin_sit">Great place to sit</string>
+    <string name="pin_view">Nice view</string>
+    <string name="pin_shelter">Shelter from rain</string>
+    <string name="pin_quiet">Real quiet</string>
+    <string name="pin_smell">Smells lovely</string>
+    <string name="pin_birdsong">Birds sing here</string>
+    <string name="pin_crow">A crow lives here</string>
+    <string name="pin_cat">Friendly cat</string>
+    <string name="pin_ducks">Ducks and geese</string>
+    <string name="pin_tree">Special tree</string>
+    <string name="pin_building">Beautiful building</string>
+    <string name="pin_path">Hidden path</string>
+    <string name="pin_other">Something else</string>
+
+    <!-- Map downloads -->
+    <string name="maps_downloads_channel">Map downloads</string>
+    <string name="maps_downloading_notif">Downloading %1$s</string>
+
+    <!-- Onboarding, province picker and map downloads -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_choose">Download a map to explore!</string>
+    <string name="onboarding_1_title">Go and discover</string>
+    <string name="onboarding_1_body">Misty Steps hides your local area in mist. It is an invitation to go out and find what is there: a street you never took, a view, a bench you did not know about.</string>
+    <string name="onboarding_2_title">Wandering clears the mist</string>
+    <string name="onboarding_2_body">Tap Start wandering and walk, run or cycle. Your wandering clears the mist around you.\n\nRiding in a car or train does not count!</string>
+    <string name="onboarding_3_title">Leave a pin</string>
+    <string name="onboarding_3_body">Tap the knot button, pick what you found, then move the map to the spot and tap Drop here: a bench, a view, a friendly dog. Long-pressing the map works too.\n\nIn the mist? Walk there first: pins go on cleared ground.</string>
+    <string name="onboarding_4_title">Works offline</string>
+    <string name="onboarding_4_body">It keeps going with the screen off, so put your phone away and enjoy the walk, but don’t forget to end it.\n\nFor now it only works in the Netherlands: download an area and get going!</string>
+    <string name="picker_title">Which area would you like to deeply explore?</string>
+    <string name="picker_country_nl">Netherlands</string>
+    <string name="picker_country_be">Belgium</string>
+    <string name="picker_country_de">Germany</string>
+    <string name="picker_selected_of">%1$d of %2$d</string>
+    <string name="picker_total">Total: %1$s</string>
+    <string name="picker_skip">Skip for now</string>
+    <string name="picker_later">You can add more any time under Your maps.</string>
+    <string name="picker_existing">The online map is gone in this version. Pick the areas you walk in to get your streets back.</string>
+    <string name="picker_offline">Go online once to see the maps.</string>
+    <string name="data_warning">%1$s. You’re on mobile data. Download anyway?</string>
+    <string name="data_download">Download</string>
+    <string name="data_wait_wifi">Wait for Wi-Fi</string>
+    <string name="offer_card">No map of %1$s yet. Download (%2$s)</string>
+    <string name="maps_title">Your maps</string>
+    <string name="curious_title">Curious places</string>
+    <string name="curious_soon">Coming soon</string>
+    <string name="curious_body">Small, odd places picked by local guides, shown above the mist so you want to go and find them. Nothing is installed yet.</string>
+    <string name="maps_add">Add an area</string>
+    <string name="maps_streets_ready">Streets and neighbourhoods are ready</string>
+    <string name="maps_update">Update</string>
+    <string name="maps_remove">Remove</string>
+    <string name="maps_data_year">Data from %1$d</string>
+    <string name="maps_downloading">Downloading… %1$s</string>
+    <string name="maps_failed">Download failed. Try again.</string>
+    <string name="maps_no_space">Not enough space on this phone.</string>
+    <string name="maps_update_app">Update the app to use new maps.</string>
+    <string name="picker_continue">Continue</string>
+    <string name="picker_keep_going">Downloads continue in the background. You can leave this page.</string>
+    <string name="download_starting">Starting…</string>
+    <string name="download_detail">%1$s of %2$s · %3$s</string>
+    <string name="download_speed">%1$s/s</string>
+    <string name="download_eta_sec">about %1$d s left</string>
+    <string name="download_eta_min">about %1$d min left</string>
+    <string name="download_pill">Downloading %1$s</string>
+    <plurals name="picker_download">
+        <item quantity="one">Download %1$d area</item>
+        <item quantity="other">Download %1$d areas</item>
+    </plurals>
+
+    <!-- Anonymous open count -->
+    <!-- Usage counts card -->
+    <string name="radius_title">Mist cleared</string>
+    <string name="radius_value">%1$d m</string>
+    <string name="radius_body">How much mist a step clears. Applies to new steps only.</string>
+    <string name="usage_title">Usage counts</string>
+    <string name="usage_body">Count how often the app is opened, anonymously.</string>
+    <string name="usage_what">What is sent</string>
+    <string name="usage_sent_note">Nothing else is sent: no ID, no location, no walks.</string>
+    <string name="usage_close">Close</string>
+    <!-- Naming characters -->
+    <string name="character_rename_title">Name your wanderer</string>
+    <string name="character_rename_hint">Name</string>
+    <string name="character_rename_empty">Leave empty for %1$s</string>
+    <string name="character_rename_cd">Rename %1$s</string>
+    <string name="postcard_with">with %1$s</string>
+    <!-- The steps line on the walk postcard: %1$s is the number (31,000), %2$s the name of your animal. -->
+    <string name="postcard_steps">That is about %1$s %2$s steps.</string>
+    <string name="ios_dialog_settings_text">To clear the mist, allow Misty Steps to use your location in Settings (Location → While Using the App, with Precise Location on).</string>
+
+    <!-- Magic eraser -->
+    <string name="eraser_button">Magic eraser</string>
+    <string name="eraser_hint_zoom">Zoom in a bit so the eraser has something to hold on to.</string>
+    <string name="eraser_done">Put it down</string>
+    <string name="eraser_undo">Undo</string>
+    <string name="eraser_sheet_title">The Magic Eraser</string>
+    <string name="eraser_sheet_body">For the completionists and the hard-to-reach corners: the eraser lets you rub away the mist you... missed. Buying it counts as a donation to the app. Misty Steps is built, maintained and hosted by one dude, so your support really helps!</string>
+    <string name="eraser_sheet_buy">Get it for %1$s</string>
+    <string name="eraser_sheet_not_now">Not now</string>
+    <string name="eraser_taste_used">That was your free taste. Want the whole eraser?</string>
+    <string name="eraser_unavailable">The store is not answering right now. Try again in a minute.</string>
+    <string name="eraser_thanks">Thank you. Go erase something.</string>
+
+    <!-- Fun facts on the stats page. %1$s is the number (590, 1.5, 0.017%). Each sentence is written for its own reference. -->
+    <string name="facts_title">Fun facts</string>
+    <string name="fact_distance_swan">You wandered %1$s mute swans, beak to tail.</string>
+    <string name="fact_distance_bike">You wandered %1$s Dutch bikes, wheel to wheel.</string>
+    <string name="fact_distance_seal">You wandered %1$s Wadden Sea seals, nose to tail.</string>
+    <string name="fact_distance_frisian_horse">You wandered %1$s Frisian horses, nose to tail.</string>
+    <string name="fact_distance_humpback">You wandered %1$s humpback whales, nose to tail.</string>
+    <string name="fact_distance_tennis_court">You wandered %1$s tennis courts, end to end.</string>
+    <string name="fact_distance_blue_whale">You wandered %1$s blue whales, nose to tail.</string>
+    <string name="fact_distance_oldehove">You wandered %1$s leaning Oldehoves, flat on the ground.</string>
+    <string name="fact_distance_football_pitch">You wandered %1$s football pitches, goal to goal.</string>
+    <string name="fact_distance_dom_tower">Stack %1$s Dom Towers: that is how far you wandered.</string>
+    <string name="fact_distance_euromast">You wandered %1$s Euromasts lying down.</string>
+    <string name="fact_distance_erasmusbrug">You wandered %1$s Erasmus Bridges, bank to bank.</string>
+    <string name="fact_distance_zeelandbrug">You wandered the Zeeland Bridge %1$s times.</string>
+    <string name="fact_distance_oosterschelde">You wandered the Oosterschelde storm surge barrier %1$s times.</string>
+    <string name="fact_distance_afsluitdijk">You wandered the Afsluitdijk %1$s times.</string>
+    <string name="fact_distance_marathon">You wandered %1$s marathons.</string>
+    <string name="fact_distance_elfsteden">You wandered %1$s Elfstedentochten.</string>
+    <string name="fact_area_parking_space">You cleared as much ground as %1$s parking spaces.</string>
+    <string name="fact_area_tennis_court">You cleared as much ground as %1$s tennis courts.</string>
+    <string name="fact_area_football_pitch">You cleared as much ground as %1$s football pitches.</string>
+    <string name="fact_area_madurodam">You cleared %1$s Madurodams.</string>
+    <string name="fact_area_keukenhof">You cleared %1$s Keukenhofs.</string>
+    <string name="fact_area_vondelpark">You cleared %1$s Vondelparks.</string>
+    <string name="fact_area_vlieland">You cleared Vlieland %1$s times over.</string>
+    <string name="fact_area_schiermonnikoog">You cleared %1$s Schiermonnikoogs.</string>
+    <string name="fact_area_hoge_veluwe">You cleared the Hoge Veluwe %1$s times over.</string>
+    <string name="fact_area_ameland">You cleared Ameland %1$s times over.</string>
+    <string name="fact_area_texel">You cleared %1$s Texels.</string>
+    <string name="fact_area_flevoland">You cleared Flevoland %1$s times over.</string>
+    <string name="fact_area_friesland">You cleared %1$s Frieslands.</string>
+    <string name="fact_volume_bathtub">That is %1$s bathtubs of mist.</string>
+    <string name="fact_volume_frisian_horse">That is %1$s Frisian horses of mist.</string>
+    <string name="fact_volume_elephant">That is %1$s elephants of mist.</string>
+    <string name="fact_volume_garden_pool">That is %1$s garden pools of mist.</string>
+    <string name="fact_volume_blue_whale">That is %1$s blue whales of mist.</string>
+    <string name="fact_volume_olympic_pool">That is %1$s Olympic swimming pools of mist.</string>
+    <string name="fact_volume_madurodam">That is %1$s Madurodams of mist, 2 metres deep.</string>
+    <string name="fact_volume_keukenhof">That is %1$s Keukenhofs of mist, 2 metres deep.</string>
+    <string name="fact_volume_vondelpark">That is %1$s Vondelparks of mist, 2 metres deep.</string>
+    <string name="fact_volume_schiermonnikoog">That is %1$s Schiermonnikoogs of mist, 2 metres deep.</string>
+    <string name="fact_volume_texel">That is %1$s Texels of mist, 2 metres deep.</string>
+    <string name="fact_volume_markermeer">That is %1$s times the Markermeer, in mist.</string>
+    <string name="fact_volume_ijsselmeer">That is %1$s times the IJsselmeer, in mist.</string>
+    <!-- Fun facts: the steps your selected animal needed for all your distance. %1$s is its name, %2$s the number. -->
+    <string name="fact_character_steps">Your %1$s needed about %2$s steps to walk all that.</string>
+</resources>
