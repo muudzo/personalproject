@@ -1,0 +1,85 @@
+:root {
+  --slate: #17202a;
+  --slate-2: #263444;
+  --amber: #f2b84b;
+  --cream: #f8f3e8;
+  --green: #8db596;
+  --red: #c85a54;
+  --ink: #18212b;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--slate);
+  color: var(--cream);
+  overscroll-behavior: none;
+}
+button, select, input { font: inherit; }
+button { cursor: pointer; }
+
+.app-shell {
+  min-height: 100dvh;
+  display: grid;
+  grid-template-rows: auto auto minmax(360px, 1fr) auto;
+  background: linear-gradient(180deg, #1d2a35 0%, #111923 100%);
+}
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: max(14px, env(safe-area-inset-top)) 16px 10px;
+}
+.eyebrow { margin: 0 0 3px; text-transform: uppercase; letter-spacing: .12em; font-size: 11px; color: #c7d0d9; }
+h1 { margin: 0; font-size: 25px; line-height: 1; }
+h1 span { color: var(--amber); }
+.icon-button {
+  width: 48px; height: 48px; border: 1px solid rgba(255,255,255,.14);
+  border-radius: 50%; background: rgba(255,255,255,.08); color: white; font-size: 22px;
+}
+.status-row { display: grid; grid-template-columns: 82px 116px 1fr; gap: 8px; padding: 0 16px 10px; }
+.status-card { min-width: 0; padding: 8px 10px; border-radius: 10px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.08); }
+.status-card span { display: block; font-size: 10px; color: #bdc7d1; text-transform: uppercase; }
+.status-card strong { display: block; margin-top: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.status-card.wide strong { color: var(--amber); }
+
+.map-panel { position: relative; margin: 0 10px; overflow: hidden; border: 2px solid rgba(242,184,75,.5); border-radius: 18px; background: #99a99b; }
+#mapCanvas { width: 100%; height: 100%; display: block; touch-action: none; }
+.map-hint { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); width: max-content; max-width: calc(100% - 92px); text-align: center; font-size: 12px; color: white; background: rgba(23,32,42,.82); border-radius: 999px; padding: 8px 12px; pointer-events: none; }
+.locate-button { position: absolute; right: 12px; top: 12px; width: 52px; height: 52px; border: 0; border-radius: 50%; background: var(--cream); color: var(--slate); font-size: 26px; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
+
+.action-dock { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; padding: 10px 12px max(10px, env(safe-area-inset-bottom)); }
+.pin-button { min-height: 76px; border: 1px solid rgba(255,255,255,.12); border-radius: 14px; background: #263444; color: white; display: grid; place-items: center; padding: 7px 4px; }
+.pin-button span { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 50%; background: var(--amber); color: var(--ink); font-size: 22px; }
+.pin-button small { font-size: 11px; }
+
+.sheet { position: fixed; inset: 0; z-index: 20; display: none; align-items: end; background: rgba(5,10,15,.58); }
+.sheet.open { display: flex; }
+.sheet-card { width: 100%; max-height: 82dvh; overflow-y: auto; border-radius: 24px 24px 0 0; background: var(--cream); color: var(--ink); padding: 18px 16px calc(24px + env(safe-area-inset-bottom)); box-shadow: 0 -12px 40px rgba(0,0,0,.28); }
+.sheet-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+.sheet-header h2 { margin: 0; }
+.sheet-header .icon-button { color: var(--ink); background: #e8e4da; border: 0; }
+.field-label { display: block; font-weight: 700; margin: 8px 0 6px; }
+select { width: 100%; height: 54px; border: 2px solid #ccd3d7; border-radius: 12px; background: white; padding: 0 12px; }
+.button-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 14px; }
+.primary-button, .secondary-button { min-height: 52px; border-radius: 12px; border: 0; padding: 10px 12px; font-weight: 800; }
+.primary-button { grid-column: 1 / -1; background: var(--amber); color: var(--ink); }
+.secondary-button { background: #dde3e4; color: var(--ink); border: 1px solid #c9d1d3; }
+.cycle-history { display: grid; gap: 8px; }
+.cycle-row { display: flex; justify-content: space-between; background: white; border: 1px solid #dde1df; border-radius: 10px; padding: 10px; }
+
+.pin-sheet-card { max-width: 520px; margin: 0 auto; }
+.attachment-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+.attachment-button { display: grid; place-items: center; }
+.attachment-button input { display: none; }
+.attachment-status { min-height: 20px; text-align: center; color: #667179; font-size: 13px; }
+
+#summaryDialog { width: min(92vw, 620px); border: 0; border-radius: 18px; padding: 12px; background: #eef1ed; }
+#summaryCanvas { display: block; width: 100%; height: auto; border-radius: 10px; }
+.dialog-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+
+@media (min-width: 800px) {
+  .app-shell { max-width: 620px; margin: 0 auto; min-height: 100dvh; border-left: 1px solid rgba(255,255,255,.08); border-right: 1px solid rgba(255,255,255,.08); }
+}

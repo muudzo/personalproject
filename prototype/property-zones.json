@@ -1,0 +1,20 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "id": "north-paddock", "name": "North Paddock" },
+      "geometry": { "type": "Polygon", "coordinates": [[[-17.835,31.050],[-17.835,31.060],[-17.820,31.060],[-17.820,31.050],[-17.835,31.050]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "orchard-block", "name": "Orchard Block" },
+      "geometry": { "type": "Polygon", "coordinates": [[[-17.820,31.050],[-17.820,31.060],[-17.805,31.060],[-17.805,31.050],[-17.820,31.050]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "south-grazing", "name": "South Grazing" },
+      "geometry": { "type": "Polygon", "coordinates": [[[-17.835,31.035],[-17.835,31.050],[-17.805,31.050],[-17.805,31.035],[-17.835,31.035]]] }
+    }
+  ]
+}

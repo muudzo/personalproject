@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#17202a">
+  <title>FieldSweep Probe</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Research by Design · Offline V1</p>
+        <h1>FieldSweep <span>Probe</span></h1>
+      </div>
+      <button id="settingsButton" class="icon-button" type="button" aria-label="Open settings">⚙</button>
+    </header>
+
+    <section class="status-row" aria-label="Inspection status">
+      <div class="status-card">
+        <span>Cycle</span>
+        <strong id="cycleLabel">#1</strong>
+      </div>
+      <div class="status-card">
+        <span>Mode</span>
+        <strong id="modeLabel">Walking</strong>
+      </div>
+      <div class="status-card wide">
+        <span id="zoneLabel">North Paddock</span>
+        <strong id="coverageLabel">0% inspected</strong>
+      </div>
+    </section>
+
+    <section class="map-panel" id="mapPanel">
+      <canvas id="mapCanvas" aria-label="Interactive field coverage map"></canvas>
+      <div id="mapHint" class="map-hint">Tap the map to start coverage · GPS will update while this page stays open</div>
+      <button id="locateButton" class="locate-button" type="button" aria-label="Use current location">◎</button>
+    </section>
+
+    <nav class="action-dock" aria-label="Field actions">
+      <button id="fenceButton" class="pin-button" type="button" data-category="Fence/Gate"><span>▦</span><small>Fence</small></button>
+      <button id="waterButton" class="pin-button" type="button" data-category="Water/Irrigation"><span>♒</span><small>Water</small></button>
+      <button id="cropButton" class="pin-button" type="button" data-category="Crop/Pest"><span>✣</span><small>Crop</small></button>
+      <button id="livestockButton" class="pin-button" type="button" data-category="Livestock/Asset"><span>♞</span><small>Livestock</small></button>
+    </nav>
+
+    <aside id="settingsSheet" class="sheet" aria-hidden="true">
+      <div class="sheet-card">
+        <div class="sheet-header">
+          <h2>Inspection settings</h2>
+          <button id="closeSettings" class="icon-button" type="button" aria-label="Close settings">×</button>
+        </div>
+
+        <label class="field-label" for="vehicleMode">Vehicle mode</label>
+        <select id="vehicleMode">
+          <option value="walking">Walking · 15 km/h</option>
+          <option value="vehicle">Tractor/Quad · 35 km/h</option>
+        </select>
+
+        <div class="button-grid">
+          <button id="startCycleButton" class="primary-button" type="button">Start New Inspection Cycle</button>
+          <button id="exportJsonButton" class="secondary-button" type="button">Export JSON</button>
+          <button id="exportCsvButton" class="secondary-button" type="button">Export CSV</button>
+          <button id="summaryButton" class="secondary-button" type="button">Create Summary Card</button>
+        </div>
+
+        <h3>Archived cycles</h3>
+        <div id="cycleHistory" class="cycle-history"></div>
+      </div>
+    </aside>
+
+    <aside id="pinSheet" class="sheet" aria-hidden="true">
+      <div class="sheet-card pin-sheet-card">
+        <div class="sheet-header">
+          <div>
+            <p class="eyebrow">New field issue</p>
+            <h2 id="pinCategoryTitle">Fence/Gate</h2>
+          </div>
+          <button id="closePin" class="icon-button" type="button" aria-label="Close pin form">×</button>
+        </div>
+        <button id="dropPinButton" class="primary-button" type="button">Drop Pin Here</button>
+        <div class="attachment-row">
+          <label class="secondary-button attachment-button">Photo<input id="photoInput" type="file" accept="image/*" capture="environment"></label>
+          <button id="recordButton" class="secondary-button" type="button">Record Memo</button>
+        </div>
+        <p id="attachmentStatus" class="attachment-status">No optional attachment</p>
+      </div>
+    </aside>
+
+    <dialog id="summaryDialog">
+      <canvas id="summaryCanvas" width="1080" height="1080"></canvas>
+      <div class="dialog-actions">
+        <button id="closeSummary" class="secondary-button" type="button">Close</button>
+        <button id="downloadSummary" class="primary-button" type="button">Download PNG</button>
+      </div>
+    </dialog>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
