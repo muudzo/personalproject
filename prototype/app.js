@@ -484,3 +484,7 @@ loadState();
 $("vehicleMode").value = state.vehicleMode;
 loadZones();
 updateStatus();
+
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {}));
+}

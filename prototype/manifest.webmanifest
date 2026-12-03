@@ -1,0 +1,9 @@
+{
+  "name": "FieldSweep Probe",
+  "short_name": "FieldSweep",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#17202a",
+  "theme_color": "#17202a",
+  "icons": []
+}
