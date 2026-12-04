@@ -23,6 +23,13 @@
 
     <section class="map-wrap">
       <canvas id="map" aria-label="Your gradually uncovered city map"></canvas>
+      <div class="guide-bubble">
+        <img src="city-guide.png" alt="A small city guide companion">
+        <div><strong id="guideName">Miso</strong><span id="guideMessage">A new corner is waiting.</span></div>
+      </div>
+      <div class="month-strip" aria-label="First month progress">
+        <span>First month</span><div class="month-dots"><i></i><i></i><i></i><i></i></div>
+      </div>
       <div class="map-note" id="mapNote">Tap map to mark a place you discovered</div>
       <button id="locate" class="locate" aria-label="Use location">◎</button>
     </section>
