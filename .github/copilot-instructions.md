@@ -50,3 +50,12 @@ Adapt the concepts to newcomer mental mapping. Do not import fitness labels or w
 - Serve and verify `cityanchor/` over localhost before visual review.
 - Audit mobile widths, desktop widths, touch targets, canvas sizing, and text contrast.
 - Keep sequential Git commits for each distinct pass or bug fix.
+
+## V1 Prototype Guardrails
+
+- The browser implementation is a vanilla HTML, CSS, and JavaScript PWA only. Do not add React, build bundlers, external backends, accounts, or cloud services.
+- Use the “Quiet Field Journal” visual frame: warm cream mornings, sage/teal cleared areas, and soft slate evening mist.
+- Never add streaks, completion percentages, step counts, calories, red warning states, leaderboards, or competitive metrics.
+- The main map view must fit a `390x844` mobile viewport without vertical scrolling or clipped bottom labels.
+- Keep changes minimal and scoped to the active skill's target files.
+- Preserve the existing `prototype/shared/city-familiarity.js` interface unless the user explicitly requests a change.
