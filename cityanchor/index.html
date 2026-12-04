@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>CityAnchor · My First Month</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div>
+        <p>CityAnchor · Private on this device</p>
+        <h1>My first month</h1>
+      </div>
+      <button id="settings" class="round" aria-label="Settings">⚙</button>
+    </header>
+
+    <section class="familiarity">
+      <div><span>Neighborhood</span><strong id="neighborhood">Finding area…</strong></div>
+      <div><span>New Corners Found</span><strong id="corners">0</strong></div>
+    </section>
+
+    <section class="map-wrap">
+      <canvas id="map" aria-label="Your gradually uncovered city map"></canvas>
+      <div class="map-note" id="mapNote">Tap map to mark a place you discovered</div>
+      <button id="locate" class="locate" aria-label="Use location">◎</button>
+    </section>
+
+    <section class="anchors" aria-label="Survival anchor pins">
+      <button data-category="Budget Groceries" data-icon="$"><span>$</span><small>Groceries</small></button>
+      <button data-category="Quiet Study Spot" data-icon="◫"><span>◫</span><small>Study</small></button>
+      <button data-category="Essential Service" data-icon="＋"><span>＋</span><small>Essential</small></button>
+      <button data-category="Cozy Safe Hangout" data-icon="⌂"><span>⌂</span><small>Hangout</small></button>
+      <button data-category="Avoid Confusing Spot" data-icon="≈"><span>≈</span><small>Avoid</small></button>
+    </section>
+
+    <aside id="sheet" class="sheet" aria-hidden="true">
+      <div class="sheet-card">
+        <div class="sheet-title">
+          <div><p>Survival anchor</p><h2 id="pinTitle">Place</h2></div>
+          <button id="close" class="round">×</button>
+        </div>
+        <button id="drop" class="primary">Drop anchor here</button>
+        <label class="tip">Optional tip <input id="tip" maxlength="80" placeholder="e.g. cheap lunch after 2pm"></label>
+        <button id="voice" class="secondary">Record one-tap voice note</button>
+        <p id="voiceStatus"></p>
+      </div>
+    </aside>
+
+    <aside id="settingsSheet" class="sheet" aria-hidden="true">
+      <div class="sheet-card">
+        <div class="sheet-title"><div><p>Research</p><h2>Settings</h2></div><button id="closeSettings" class="round">×</button></div>
+        <button id="exportJson" class="secondary">Export anonymized JSON</button>
+        <button id="exportCsv" class="secondary">Export anonymized CSV</button>
+        <button id="reset" class="secondary">Reset local prototype</button>
+      </div>
+    </aside>
+  </main>
+  <script src="app.js" defer></script>
+</body>
+</html>
